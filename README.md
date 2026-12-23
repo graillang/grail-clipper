@@ -22,7 +22,7 @@ delta callback.
 Add the package to your project's `grail.pkg`:
 
 ```
-dep clipper https://github.com/sashaduke/grail-clipper
+dep clipper https://github.com/graillang/grail-clipper
 ```
 
 ```grail
